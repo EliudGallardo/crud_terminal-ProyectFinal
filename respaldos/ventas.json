@@ -1,0 +1,20 @@
+[
+    {
+        "id": 6,
+        "usuario_id": 10,
+        "producto_id": 10,
+        "cantidad": 2
+    },
+    {
+        "id": 7,
+        "usuario_id": 11,
+        "producto_id": 11,
+        "cantidad": 3
+    },
+    {
+        "id": 8,
+        "usuario_id": 11,
+        "producto_id": 11,
+        "cantidad": 2
+    }
+]

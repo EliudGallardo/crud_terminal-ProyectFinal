@@ -1,0 +1,26 @@
+[
+    {
+        "id": 9,
+        "nombre": "javi",
+        "edad": 23,
+        "correo": "javi@gmail.com"
+    },
+    {
+        "id": 10,
+        "nombre": "cesar",
+        "edad": 21,
+        "correo": "cesar@gmail.com"
+    },
+    {
+        "id": 11,
+        "nombre": "pepe",
+        "edad": 30,
+        "correo": "pepe@gmail.com"
+    },
+    {
+        "id": 12,
+        "nombre": "Panjiro",
+        "edad": 29,
+        "correo": "pan@gmail.com"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 10,
+        "nombre": "goma",
+        "precio": 20.0,
+        "stock": 48
+    },
+    {
+        "id": 11,
+        "nombre": "banco",
+        "precio": 500.0,
+        "stock": 35
+    },
+    {
+        "id": 12,
+        "nombre": "milanesa",
+        "precio": 150.0,
+        "stock": 50
+    }
+]

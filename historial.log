@@ -1,0 +1,103 @@
+[2026-05-27 19:34:56] Sistema iniciado
+[2026-05-27 19:39:31] Usuario agregado: Eliud
+[2026-05-27 19:39:45] Consulta de usuarios
+[2026-05-27 19:39:48] Consulta de usuarios
+[2026-05-27 19:39:50] Consulta de usuarios
+[2026-05-27 19:40:02] Consulta de usuarios
+[2026-05-27 19:40:46] Usuario actualizado ID: 1
+[2026-05-27 19:40:51] Consulta de usuarios
+[2026-05-27 19:41:03] Usuario eliminado ID: 1
+[2026-05-27 19:41:06] Consulta de usuarios
+[2026-05-27 19:41:24] Usuario agregado: Eliud
+[2026-05-27 19:52:19] Producto agregado: laptop
+[2026-05-27 19:52:27] Consulta de productos
+[2026-05-27 19:52:37] Consulta de productos
+[2026-05-27 19:52:53] Consulta de productos
+[2026-05-27 19:53:24] Producto agregado: mac
+[2026-05-27 19:53:33] Consulta de productos
+[2026-05-27 19:54:05] Producto actualizado ID: 2
+[2026-05-27 19:54:19] Producto eliminado ID: 1
+[2026-05-27 19:54:21] Consulta de usuarios
+[2026-05-27 19:54:25] Consulta de productos
+[2026-05-27 19:54:40] Consulta de usuarios
+[2026-05-27 19:54:47] Consulta de productos
+[2026-05-27 20:07:05] Usuario agregado: Eli
+[2026-05-27 20:07:36] Producto agregado: audifonos
+[2026-05-27 20:08:10] Consulta de ventas
+[2026-05-27 20:08:58] Consulta de ventas
+[2026-05-27 20:09:51] Consulta de usuarios
+[2026-05-27 20:10:23] Consulta de ventas
+[2026-05-27 20:11:13] Consulta de usuarios
+[2026-05-27 20:11:25] Consulta de productos
+[2026-05-27 20:11:50] Venta registrada Usuario:3 Producto:3
+[2026-05-27 20:11:53] Consulta de ventas
+[2026-05-27 20:12:58] Usuario agregado: willi
+[2026-05-27 20:12:59] Consulta de usuarios
+[2026-05-27 20:13:11] Consulta de productos
+[2026-05-27 20:13:38] Producto agregado: raton
+[2026-05-27 20:13:47] Venta registrada Usuario:4 Producto:4
+[2026-05-27 20:15:18] Consulta de productos
+[2026-05-27 20:33:44] Tabla productos truncada
+[2026-05-27 20:33:57] Consulta de productos
+[2026-05-27 20:37:12] Usuario agregado: lore
+[2026-05-27 20:37:26] Usuario agregado: karen
+[2026-05-27 20:37:45] Producto agregado: teclado
+[2026-05-27 20:38:39] Consulta de productos
+[2026-05-27 20:38:48] Consulta de usuarios
+[2026-05-27 20:38:58] Respaldo JSON generado
+[2026-05-27 20:39:45] Venta registrada Usuario:5 Producto:5
+[2026-05-27 20:39:56] Respaldo JSON generado
+[2026-05-27 20:44:03] Usuario agregado: diego
+[2026-05-27 20:44:33] Producto agregado: escritorio
+[2026-05-27 20:44:50] Consulta de usuarios
+[2026-05-27 20:44:55] Consulta de productos
+[2026-05-27 20:45:29] Producto agregado: pizarron
+[2026-05-27 20:45:31] Consulta de productos
+[2026-05-27 20:45:43] Venta registrada Usuario:7 Producto:7
+[2026-05-27 20:45:58] Respaldo JSON generado
+[2026-05-27 20:46:43] Todas las tablas truncadas
+[2026-05-27 20:47:26] Consulta de usuarios
+[2026-05-27 20:47:35] Consulta de productos
+[2026-05-27 20:48:04] Respaldo JSON generado
+[2026-05-27 20:48:21] Base de datos restaurada desde JSON
+[2026-05-27 20:48:36] Respaldo JSON generado
+[2026-05-27 20:48:47] Consulta de usuarios
+[2026-05-27 20:49:01] Usuario agregado: eliud
+[2026-05-27 20:49:13] Producto agregado: lap
+[2026-05-27 20:49:22] Consulta de usuarios
+[2026-05-27 20:50:08] Producto agregado: lapiz
+[2026-05-27 20:50:11] Consulta de usuarios
+[2026-05-27 20:50:16] Consulta de productos
+[2026-05-27 20:50:31] Venta registrada Usuario:8 Producto:8
+[2026-05-27 20:50:47] Respaldo JSON generado
+[2026-05-27 20:51:05] Todas las tablas truncadas
+[2026-05-27 20:51:32] Consulta de usuarios
+[2026-05-27 20:51:38] Consulta de productos
+[2026-05-27 20:51:51] Base de datos restaurada desde JSON
+[2026-05-27 20:51:52] Consulta de usuarios
+[2026-05-27 20:52:04] Consulta de productos
+[2026-05-27 20:52:16] Respaldo JSON generado
+[2026-05-27 20:52:28] Todas las tablas truncadas
+[2026-05-27 20:52:32] Respaldo JSON generado
+[2026-05-27 20:52:35] Base de datos restaurada desde JSON
+[2026-05-27 20:52:39] Respaldo JSON generado
+[2026-05-27 20:52:45] Consulta de usuarios
+[2026-05-27 20:52:52] Consulta de productos
+[2026-05-27 20:53:10] Usuario agregado: javi
+[2026-05-27 20:53:12] Consulta de usuarios
+[2026-05-27 20:53:30] Producto agregado: goma
+[2026-05-27 20:53:32] Consulta de productos
+[2026-05-27 20:53:57] Usuario agregado: cesar
+[2026-05-27 20:53:59] Consulta de usuarios
+[2026-05-27 20:54:08] Respaldo JSON generado
+[2026-05-27 20:54:22] Venta registrada Usuario:10 Producto:10
+[2026-05-27 20:54:26] Respaldo JSON generado
+[2026-05-27 20:56:57] Usuario agregado: pepe
+[2026-05-27 20:57:12] Producto agregado: banco
+[2026-05-27 20:57:21] Venta registrada Usuario:11 Producto:11
+[2026-05-27 20:57:28] Respaldo JSON generado
+[2026-05-27 21:06:24] Usuario agregado: Panjiro
+[2026-05-27 21:06:57] Producto agregado: milanesa
+[2026-05-27 21:07:28] Venta registrada Usuario:11 Producto:11
+[2026-05-27 21:07:50] Respaldo JSON generado
+[2026-05-27 21:08:17] Base de datos restaurada desde JSON
